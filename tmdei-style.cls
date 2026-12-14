@@ -324,7 +324,7 @@ KOMA-script documentation for details.}]{fancyhdr}
 \providecaptionname{portuguese}{\advisorlabel}{\ifdefined\advplural{Orientadores}\else{Orientador}\fi}
 \newcommand{\coadvisorlabel}{Co-Advisor}
 \providecaptionname{american,australian,british,canadian,english,newzealand,UKenglish,USenglish}{\coadvisorlabel}{Co-Advisor}
-\providecaptionname{portuguese}{\coadvisorlabel}{Co-Orientador}
+\providecaptionname{portuguese}{\coadvisorlabel}{Co-Orientadora}
 \newcommand{\supervisorlabel}{Supervisor}
 \providecaptionname{american,australian,british,canadian,english,newzealand,UKenglish,USenglish}{\supervisorlabel}{\ifdefined\supplural{Supervisors}\else{Supervisor}\fi}
 \providecaptionname{portuguese}{\supervisorlabel}{\ifdefined\supplural{Supervisores}\else{Supervisor}\fi}
@@ -356,7 +356,7 @@ KOMA-script documentation for details.}]{fancyhdr}
 	\end{center}
 	\vfill
 	{\large \bfseries \noindent \advisorlabel: \advname } \\
-	\ifdefined\cosupname {\large \bfseries \coadvisorlabel: \coadvname} \\ \fi
+	\ifdefined\coadvname {\large \bfseries \coadvisorlabel: \coadvname} \\ \fi
 	{\large \bfseries \noindent \supervisorlabel: \supname } \\
 	\ifdefined\cosupname {\large \bfseries \cosupervisorlabel: \cosupname} \\ \fi
 	\vfill
@@ -386,7 +386,7 @@ KOMA-script documentation for details.}]{fancyhdr}
 
 \newcommand{\statementtext}{I hereby declare having conducted this academic work with integrity.\\I have not plagiarised or applied any form of undue use of information or falsification of results along the process leading to its elaboration.\\Therefore the work presented in this document is original and authored by me, having not previously been used for any other end.\\I further declare that I have fully acknowledged the Code of Ethical Conduct of P.PORTO.\\ISEP, \tdate}
 \providecaptionname{american,australian,british,canadian,english,newzealand,UKenglish,USenglish}{\statementtext}{I hereby declare having conducted this academic work with integrity.\\\\I have not plagiarised or applied any form of undue use of information or falsification of results along the process leading to its elaboration.\\\\Therefore the work presented in this document is original and authored by me, having not previously been used for any other end.\\\\I further declare that I have fully acknowledged the Code of Ethical Conduct of P.PORTO.\\\\ISEP, \tdate}
-\providecaptionname{portuguese}{\statementtext}{Declaro ter conduzido este trabalho acad\'emico com integridade.\\\\N\~{a}o plagiei ou apliquei qualquer forma de uso indevido de informa\c{c}\~{o}es ou falsifica\c{c}\~{a}o de resultados ao longo do processo que levou \`{a} sua elabora\c{c}\~{a}o.\\\\Portanto, o trabalho apresentado neste documento \'{e} original e de minha autoria, n\~{a}o tendo sido utilizado anteriormente para nenhum outro fim.\\\\Declaro ainda que tenho pleno conhecimento do C\'{o}digo de Conduta \'{E}tica do P.PORTO.\\\\ISEP, \tdate} % Portuguese
+\providecaptionname{portuguese}{\statementtext}{Declaro apresentar de forma rigorosa e transparente as ideias, contributos e os resultados provenientes das suas respectivas fontes. Declaro ainda que não recorri a plágio, falsificação ou manipulação indevida de informação, dados ou resultados. \\\\Reconheço que a utilização de ferramentas digitais e de Inteligência Artificial no desenvolvimento deste trabalho deve ser feita de forma responsável e transparente, respeitando as orientações académicas, bem como, os princípios de confidencialidade, seguraça e propriedade intelectual associados ao contexto empresarial em que o projeto se insere. A responsabilidade pela análise, validação e conteúdo final apresentado permanece minha. \\\\Declaro ainda que o trabalho apresentado neste documento é original e de minha autoria, bem como ter pleno conhecimento do Código de Conduta Ética do P.PORTO.\\\\ISEP, \tdate} % Portuguese
 
 \newenvironment{integritystatement}{
 	\checktoopen
