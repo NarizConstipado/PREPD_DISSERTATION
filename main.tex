@@ -63,6 +63,8 @@ headsepline, % Uncomment to get a line under the header
 % alphabetic citation style (e.g. [Buendía10], [Buendía10, Arcadio40])
 %\usepackage[style=alphabetic,sorting=none,backend=biber]{biblatex} % Bibtex backend with the alphabetic citation style (alphabetic citations, bibliography ordered by appearance)
 
+\usepackage{graphicx}
+\usepackage{pdfpages}
 
 \addbibresource{mainbibliography.bib} % The filename of the bibliography
 
@@ -143,13 +145,10 @@ headsepline, % Uncomment to get a line under the header
 %----------------------------------------------------------------------------------------
 % Include the appendices of the thesis as separate files from the Appendices folder
 % Uncomment the lines as you write the Appendices
-% \begin{appendices}
-
-% \input{appendices/appendixA}
-% %\input{appendices/appendixB}
-% %\input{appendices/appendixC}
-
-% \end{appendices}
+\begin{appendices}
+\input{appendices/appendixA}
+%\input{appendices/appendixC}
+\end{appendices}
 %----------------------------------------------------------------------------------------
 
 \end{document}
