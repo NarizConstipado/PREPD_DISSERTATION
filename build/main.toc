@@ -12,4 +12,4 @@
 \contentsline {chapter}{\numberline {4}Metodologia}{7}{chapter.23}%
 \contentsline {chapter}{\numberline {5}Plano de trabalho}{9}{chapter.24}%
 \contentsline {chapter}{\numberline {6}Considerações Éticas e Profissionais}{11}{chapter.25}%
-\contentsline {chapter}{Ap\^endice \numberline {A}Appendix Title Here}{13}{appendix.26}%
+\contentsline {chapter}{Bibliografia}{13}{chapter*.26}%

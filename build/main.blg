@@ -1,0 +1,15 @@
+[0] Config.pm:344> INFO - This is Biber 2.24
+[0] Config.pm:347> INFO - Logfile is 'build/main.blg'
+[22] biber:357> INFO - === Tue Dec 15, 2026, 14:40:14
+[28] Biber.pm:434> INFO - Reading 'build/main.bcf'
+[48] Biber.pm:1014> INFO - Using all citekeys in bib section 0
+[54] Biber.pm:4507> INFO - Processing section 0
+[57] Biber.pm:4700> INFO - Looking for bibtex file 'mainbibliography.bib' for section 0
+[58] bibtex.pm:1752> INFO - LaTeX decoding ...
+[61] bibtex.pm:1558> INFO - Found BibTeX data source 'mainbibliography.bib'
+[101] UCollate.pm:95> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[102] UCollate.pm:95> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+[102] Biber.pm:4336> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'pt-PT'
+[102] Biber.pm:4342> INFO - No sort tailoring available for locale 'pt-PT'
+[106] bbl.pm:707> INFO - Writing 'build/main.bbl' with encoding 'UTF-8'
+[108] bbl.pm:810> INFO - Output to build/main.bbl

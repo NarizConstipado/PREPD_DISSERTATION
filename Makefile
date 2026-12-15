@@ -31,12 +31,12 @@ all: main.pdf
 # missing file reference and interactively asking you for an alternative.
 
 main.pdf: main.tex
-	latexmk -r latexmk.rc -outdir=.build -auxdir=.build -pdf -pdflatex="pdflatex -interaction=nonstopmode" main.tex
-	@-mv ./.build/main.pdf ./ 2>/dev/null
+	latexmk -r latexmk.rc -outdir=build -auxdir=build -pdf -pdflatex="pdflatex -interaction=nonstopmode" main.tex
+	@-mv ./build/main.pdf ./ 2>/dev/null
 
 clean:
-	latexmk -r latexmk.rc -outdir=.build -auxdir=.build -C
+	latexmk -r latexmk.rc -outdir=build -auxdir=build -C
 
 clean-all:
 	@-rm -Rf `biber --cache`
-	@-rm -rf ./.build ./build 2>/dev/null
+	@-rm -rf ./build 2>/dev/null

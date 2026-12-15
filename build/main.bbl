@@ -1,0 +1,662 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{weblate_docs}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=c4c1b0c6f018b86ca47c1213f8c7007b}{%
+           family={{Weblate}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \strng{fullhash}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \strng{fullhashraw}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \strng{bibnamehash}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \strng{authorbibnamehash}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \strng{authornamehash}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \strng{authorfullhash}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \strng{authorfullhashraw}{c4c1b0c6f018b86ca47c1213f8c7007b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Version Control Integration}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.weblate.org/en/latest/vcs.html
+      \endverb
+      \verb{url}
+      \verb https://docs.weblate.org/en/latest/vcs.html
+      \endverb
+    \endentry
+    \entry{mahajan2018ipf}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=5fa276394474362268f11b5ce96179c7}{%
+           family={Mahajan},
+           familyi={M\bibinitperiod},
+           given={Sonal},
+           giveni={S\bibinitperiod}}}%
+        {{hash=32fa1df8067e5538af12d7ba4043138d}{%
+           family={Alameer},
+           familyi={A\bibinitperiod},
+           given={Abdulmajeed},
+           giveni={A\bibinitperiod}}}%
+        {{hash=99fa78b36cde4f005d488ebef2ba585b}{%
+           family={McMinn},
+           familyi={M\bibinitperiod},
+           given={Phil},
+           giveni={P\bibinitperiod}}}%
+        {{hash=39543aa9e3900ec04e5e53a0f30456ae}{%
+           family={Halfond},
+           familyi={H\bibinitperiod},
+           given={William\bibnamedelimb G.\bibnamedelimi J.},
+           giveni={W\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{196a0c75adaf2bf5049a0417750c92d6}
+      \strng{fullhash}{49e72115f4d847dab5b00b63ab6c26d7}
+      \strng{fullhashraw}{49e72115f4d847dab5b00b63ab6c26d7}
+      \strng{bibnamehash}{49e72115f4d847dab5b00b63ab6c26d7}
+      \strng{authorbibnamehash}{49e72115f4d847dab5b00b63ab6c26d7}
+      \strng{authornamehash}{196a0c75adaf2bf5049a0417750c92d6}
+      \strng{authorfullhash}{49e72115f4d847dab5b00b63ab6c26d7}
+      \strng{authorfullhashraw}{49e72115f4d847dab5b00b63ab6c26d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2018 IEEE 11th International Conference on Software Testing, Verification and Validation}
+      \field{title}{Automated Repair of Internationalization Presentation Failures in Web Pages Using Style Similarity Clustering and Search-Based Techniques}
+      \field{year}{2018}
+      \field{pages}{215\bibrangedash 226}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1109/ICST.2018.00030
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1109/ICST.2018.00030
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1109/ICST.2018.00030
+      \endverb
+    \endentry
+    \entry{rei2020comet}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=09d70d7e95a225e50433397df1f0d8b9}{%
+           family={Rei},
+           familyi={R\bibinitperiod},
+           given={Ricardo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=a740a7dbd510e741fbf196f28db08447}{%
+           family={Stewart},
+           familyi={S\bibinitperiod},
+           given={Craig},
+           giveni={C\bibinitperiod}}}%
+        {{hash=e99fa9a8450a8abcf235a6ca75b9ef0a}{%
+           family={Farinha},
+           familyi={F\bibinitperiod},
+           given={Ana\bibnamedelima C.},
+           giveni={A\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=b1ffa393a913fbcab4c0074cc07754c5}{%
+           family={Lavie},
+           familyi={L\bibinitperiod},
+           given={Alon},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{360ee160aae14af25966e1440067abc8}
+      \strng{fullhash}{cb038e1f5748686a6d5d1a4c72488848}
+      \strng{fullhashraw}{cb038e1f5748686a6d5d1a4c72488848}
+      \strng{bibnamehash}{cb038e1f5748686a6d5d1a4c72488848}
+      \strng{authorbibnamehash}{cb038e1f5748686a6d5d1a4c72488848}
+      \strng{authornamehash}{360ee160aae14af25966e1440067abc8}
+      \strng{authorfullhash}{cb038e1f5748686a6d5d1a4c72488848}
+      \strng{authorfullhashraw}{cb038e1f5748686a6d5d1a4c72488848}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing}
+      \field{title}{{COMET}: A Neural Framework for {MT} Evaluation}
+      \field{year}{2020}
+      \field{pages}{2685\bibrangedash 2702}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.18653/v1/2020.emnlp-main.213
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2020.emnlp-main.213/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2020.emnlp-main.213/
+      \endverb
+    \endentry
+    \entry{microsoft_localization_testing}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=140864078aeca1c7c35b4beb33c53c34}{%
+           family={{Microsoft}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{fullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{bibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorbibnamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authornamehash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhash}{140864078aeca1c7c35b4beb33c53c34}
+      \strng{authorfullhashraw}{140864078aeca1c7c35b4beb33c53c34}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{How to Perform Localization Testing}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing
+      \endverb
+      \verb{url}
+      \verb https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing
+      \endverb
+    \endentry
+    \entry{kocmi2023gemba}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=e79897f4c253db16d09e7dec8e012e00}{%
+           family={Kocmi},
+           familyi={K\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod}}}%
+        {{hash=94ad42493d6383b7893dd4de5edd726f}{%
+           family={Federmann},
+           familyi={F\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {European Association for Machine Translation}%
+      }
+      \strng{namehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{fullhash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{fullhashraw}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{bibnamehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authorbibnamehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authornamehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authorfullhash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authorfullhashraw}{998c12e943840c0f4edf7ae3c0266d9d}
+      \field{extraname}{1}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 24th Annual Conference of the European Association for Machine Translation}
+      \field{title}{Large Language Models Are State-of-the-Art Evaluators of Translation Quality}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{193\bibrangedash 203}
+      \range{pages}{11}
+      \verb{urlraw}
+      \verb https://aclanthology.org/2023.eamt-1.19/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2023.eamt-1.19/
+      \endverb
+    \endentry
+    \entry{kocmi2023gembamqm}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=e79897f4c253db16d09e7dec8e012e00}{%
+           family={Kocmi},
+           familyi={K\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod}}}%
+        {{hash=94ad42493d6383b7893dd4de5edd726f}{%
+           family={Federmann},
+           familyi={F\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{fullhash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{fullhashraw}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{bibnamehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authorbibnamehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authornamehash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authorfullhash}{998c12e943840c0f4edf7ae3c0266d9d}
+      \strng{authorfullhashraw}{998c12e943840c0f4edf7ae3c0266d9d}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the Eighth Conference on Machine Translation}
+      \field{title}{{GEMBA-MQM}: Detecting Translation Quality Error Spans with {GPT-4}}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{768\bibrangedash 775}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.18653/v1/2023.wmt-1.64
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/2023.wmt-1.64/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/2023.wmt-1.64/
+      \endverb
+    \endentry
+    \entry{papineni2002bleu}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=7f72c67734e28d79452d687f2b2825d0}{%
+           family={Papineni},
+           familyi={P\bibinitperiod},
+           given={Kishore},
+           giveni={K\bibinitperiod}}}%
+        {{hash=fcdf7cf3f3cfe87d0f08f8f4d98b1137}{%
+           family={Roukos},
+           familyi={R\bibinitperiod},
+           given={Salim},
+           giveni={S\bibinitperiod}}}%
+        {{hash=630f7af400534d0e9f11cc0befbb3fe3}{%
+           family={Ward},
+           familyi={W\bibinitperiod},
+           given={Todd},
+           giveni={T\bibinitperiod}}}%
+        {{hash=ecc966c09b4816bda3be0efb9bedb125}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Wei-Jing},
+           giveni={W\bibinithyphendelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{d4eb40956a6de2c2fe50bfef6a72df63}
+      \strng{fullhash}{0a6e6b36539eaebe00a3fef93d4cd32a}
+      \strng{fullhashraw}{0a6e6b36539eaebe00a3fef93d4cd32a}
+      \strng{bibnamehash}{0a6e6b36539eaebe00a3fef93d4cd32a}
+      \strng{authorbibnamehash}{0a6e6b36539eaebe00a3fef93d4cd32a}
+      \strng{authornamehash}{d4eb40956a6de2c2fe50bfef6a72df63}
+      \strng{authorfullhash}{0a6e6b36539eaebe00a3fef93d4cd32a}
+      \strng{authorfullhashraw}{0a6e6b36539eaebe00a3fef93d4cd32a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 40th Annual Meeting of the Association for Computational Linguistics}
+      \field{title}{{BLEU}: A Method for Automatic Evaluation of Machine Translation}
+      \field{year}{2002}
+      \true{nocite}
+      \field{pages}{311\bibrangedash 318}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.3115/1073083.1073135
+      \endverb
+      \verb{urlraw}
+      \verb https://aclanthology.org/P02-1040/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/P02-1040/
+      \endverb
+    \endentry
+    \entry{chatzikoumi2020evaluation}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=b8ce5bc471e7afde2d3c827d0e3f6e7a}{%
+           family={Chatzikoumi},
+           familyi={C\bibinitperiod},
+           given={Eirini},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \strng{fullhash}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \strng{fullhashraw}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \strng{bibnamehash}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \strng{authorbibnamehash}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \strng{authornamehash}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \strng{authorfullhash}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \strng{authorfullhashraw}{b8ce5bc471e7afde2d3c827d0e3f6e7a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Natural Language Engineering}
+      \field{number}{2}
+      \field{title}{How to Evaluate Machine Translation: A Review of Automated and Human Metrics}
+      \field{volume}{26}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{137\bibrangedash 161}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1017/S1351324919000469
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1017/S1351324919000469
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1017/S1351324919000469
+      \endverb
+    \endentry
+    \entry{alameer2016ipf}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=32fa1df8067e5538af12d7ba4043138d}{%
+           family={Alameer},
+           familyi={A\bibinitperiod},
+           given={Abdulmajeed},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5fa276394474362268f11b5ce96179c7}{%
+           family={Mahajan},
+           familyi={M\bibinitperiod},
+           given={Sonal},
+           giveni={S\bibinitperiod}}}%
+        {{hash=39543aa9e3900ec04e5e53a0f30456ae}{%
+           family={Halfond},
+           familyi={H\bibinitperiod},
+           given={William\bibnamedelimb G.\bibnamedelimi J.},
+           giveni={W\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{e9b1b46c7ca042179d21a8d2b4bf1955}
+      \strng{fullhash}{d9ef7b794a7fb632c738822b929b0a94}
+      \strng{fullhashraw}{d9ef7b794a7fb632c738822b929b0a94}
+      \strng{bibnamehash}{d9ef7b794a7fb632c738822b929b0a94}
+      \strng{authorbibnamehash}{d9ef7b794a7fb632c738822b929b0a94}
+      \strng{authornamehash}{e9b1b46c7ca042179d21a8d2b4bf1955}
+      \strng{authorfullhash}{d9ef7b794a7fb632c738822b929b0a94}
+      \strng{authorfullhashraw}{d9ef7b794a7fb632c738822b929b0a94}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2016 IEEE International Conference on Software Testing, Verification and Validation}
+      \field{title}{Detecting and Localizing Internationalization Presentation Failures in Web Applications}
+      \field{year}{2016}
+      \true{nocite}
+      \field{pages}{202\bibrangedash 212}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1109/ICST.2016.36
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1109/ICST.2016.36
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1109/ICST.2016.36
+      \endverb
+    \endentry
+    \entry{tanno2020visualregression}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=6bef1de7e361829330769d590eaa172f}{%
+           family={Tanno},
+           familyi={T\bibinitperiod},
+           given={Haruto},
+           giveni={H\bibinitperiod}}}%
+        {{hash=948ae7fd68ab4d2741d2904c9d4e4c37}{%
+           family={Adachi},
+           familyi={A\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=cddfc728185f0bbc82626cc4483b0328}{%
+           family={Yoshimura},
+           familyi={Y\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=d842a1cc5cea7c76c94bb2d759bf0f1f}{%
+           family={Natsukawa},
+           familyi={N\bibinitperiod},
+           given={Katsuyuki},
+           giveni={K\bibinitperiod}}}%
+        {{hash=e82d009d8f8d1c1132737c2c5f86e8c9}{%
+           family={Iwasaki},
+           familyi={I\bibinitperiod},
+           given={Hideya},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{95d72475658b9b7e775accbbead34d6e}
+      \strng{fullhash}{a25cfc739b879fbef72a72a56b7bf0f4}
+      \strng{fullhashraw}{a25cfc739b879fbef72a72a56b7bf0f4}
+      \strng{bibnamehash}{a25cfc739b879fbef72a72a56b7bf0f4}
+      \strng{authorbibnamehash}{a25cfc739b879fbef72a72a56b7bf0f4}
+      \strng{authornamehash}{95d72475658b9b7e775accbbead34d6e}
+      \strng{authorfullhash}{a25cfc739b879fbef72a72a56b7bf0f4}
+      \strng{authorfullhashraw}{a25cfc739b879fbef72a72a56b7bf0f4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Information Processing}
+      \field{title}{Region-based Detection of Essential Differences in Image-based Visual Regression Testing}
+      \field{volume}{28}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{268\bibrangedash 278}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.2197/ipsjjip.28.268
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.2197/ipsjjip.28.268
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.2197/ipsjjip.28.268
+      \endverb
+    \endentry
+    \entry{villani2019industrialhmi}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=c8c4a17d6bb90da91c8769820784103d}{%
+           family={Villani},
+           familyi={V\bibinitperiod},
+           given={Valeria},
+           giveni={V\bibinitperiod}}}%
+        {{hash=730facbeb9ea665cac3a5d501680b916}{%
+           family={Lotti},
+           familyi={L\bibinitperiod},
+           given={Giulia},
+           giveni={G\bibinitperiod}}}%
+        {{hash=9ed8a25ea9ff861de9222cda32c586b1}{%
+           family={Battilani},
+           familyi={B\bibinitperiod},
+           given={Nicola},
+           giveni={N\bibinitperiod}}}%
+        {{hash=ea5368144accce18226b2a78f622a728}{%
+           family={Fantuzzi},
+           familyi={F\bibinitperiod},
+           given={Cesare},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{c0d62f63985253f3cd91753373d1f92f}
+      \strng{fullhash}{377b6bc8df1b117d8937124a10fb1d21}
+      \strng{fullhashraw}{377b6bc8df1b117d8937124a10fb1d21}
+      \strng{bibnamehash}{377b6bc8df1b117d8937124a10fb1d21}
+      \strng{authorbibnamehash}{377b6bc8df1b117d8937124a10fb1d21}
+      \strng{authornamehash}{c0d62f63985253f3cd91753373d1f92f}
+      \strng{authorfullhash}{377b6bc8df1b117d8937124a10fb1d21}
+      \strng{authorfullhashraw}{377b6bc8df1b117d8937124a10fb1d21}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IFAC-PapersOnLine}
+      \field{number}{19}
+      \field{title}{Survey on Usability Assessment for Industrial User Interfaces}
+      \field{volume}{52}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{25\bibrangedash 30}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.ifacol.2019.12.078
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.ifacol.2019.12.078
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.ifacol.2019.12.078
+      \endverb
+    \endentry
+    \entry{zhang2020bertscore}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=733e3732b7e3ce5cf2b04cf5e9bd9cf1}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Tianyi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=68f7171bfe61e73c62ff3ffc4c84e5ab}{%
+           family={Kishore},
+           familyi={K\bibinitperiod},
+           given={Varsha},
+           giveni={V\bibinitperiod}}}%
+        {{hash=5d3c3a632d3c15054a532172777a7e40}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod}}}%
+        {{hash=68a0238356fbd88b34be8886f25938a7}{%
+           family={Weinberger},
+           familyi={W\bibinitperiod},
+           given={Kilian\bibnamedelima Q.},
+           giveni={K\bibinitperiod\bibinitdelim Q\bibinitperiod}}}%
+        {{hash=bda57b6734e461152eada7e447798ca8}{%
+           family={Artzi},
+           familyi={A\bibinitperiod},
+           given={Yoav},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{fullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{fullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{bibnamehash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{authorbibnamehash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{authornamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authorfullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{authorfullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations}
+      \field{title}{{BERTScore}: Evaluating Text Generation with {BERT}}
+      \field{year}{2020}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1904.09675
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1904.09675
+      \endverb
+    \endentry
+    \entry{lommel2014mqm}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=31e83eea1f91a6a6bf218d4f31366018}{%
+           family={Lommel},
+           familyi={L\bibinitperiod},
+           given={Arle\bibnamedelima Richard},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=9dfc10f68da205847867a54b792e5092}{%
+           family={Burchardt},
+           familyi={B\bibinitperiod},
+           given={Aljoscha},
+           giveni={A\bibinitperiod}}}%
+        {{hash=23003e1673a40eb3adc053b28475979f}{%
+           family={Uszkoreit},
+           familyi={U\bibinitperiod},
+           given={Hans},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{df7b2a958b80ea9480aeb2ddfc16ea3f}
+      \strng{fullhash}{f9dbf4d059d6251f9808d782a87962fa}
+      \strng{fullhashraw}{f9dbf4d059d6251f9808d782a87962fa}
+      \strng{bibnamehash}{f9dbf4d059d6251f9808d782a87962fa}
+      \strng{authorbibnamehash}{f9dbf4d059d6251f9808d782a87962fa}
+      \strng{authornamehash}{df7b2a958b80ea9480aeb2ddfc16ea3f}
+      \strng{authorfullhash}{f9dbf4d059d6251f9808d782a87962fa}
+      \strng{authorfullhashraw}{f9dbf4d059d6251f9808d782a87962fa}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Tradumàtica: Tecnologies de la Traducció}
+      \field{title}{Multidimensional Quality Metrics ({MQM}): A Framework for Declaring and Describing Translation Quality Metrics}
+      \field{volume}{12}
+      \field{year}{2014}
+      \true{nocite}
+      \field{pages}{455\bibrangedash 463}
+      \range{pages}{9}
+      \verb{urlraw}
+      \verb https://www.dfki.de/en/web/research/projects-and-publications/publication/7717
+      \endverb
+      \verb{url}
+      \verb https://www.dfki.de/en/web/research/projects-and-publications/publication/7717
+      \endverb
+    \endentry
+    \entry{iso9241_210}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{7}
+      \field{title}{ISO 9241-210:2019 -- Ergonomics of Human-System Interaction: Human-centred Design for Interactive Systems}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/77520.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/77520.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
