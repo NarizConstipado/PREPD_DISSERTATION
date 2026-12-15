@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.12.14)  14 DEC 2026 18:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Arch Linux) (preloaded format=pdflatex 2026.12.14)  14 DEC 2026 23:39
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1598,7 +1598,7 @@ Package biblatex Info: Reference segment=0 on input line 112.
 \openout9 = `main.glsdefs'.
 
 )
-<.//frontmatter/assets/isep_logo.pdf, id=163, 8130.375pt x 993.7125pt>
+<.//frontmatter/assets/isep_logo.pdf, id=71, 8130.375pt x 993.7125pt>
 File: .//frontmatter/assets/isep_logo.pdf Graphic file (type pdf)
 <use .//frontmatter/assets/isep_logo.pdf>
 Package pdftex.def Info: .//frontmatter/assets/isep_logo.pdf  used on input lin
@@ -1654,48 +1654,45 @@ Underfull \hbox (badness 10000) in paragraph at lines 18--19
 
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 18--19
-
- []
-
 LaTeX Font Info:    Trying to load font information for OT1+cmbr on input line 
-25.
+37.
 (/usr/share/texmf-dist/tex/latex/cmbright/ot1cmbr.fd
 File: ot1cmbr.fd 2005/04/13 v8.1 (WaS)
 )
 LaTeX Font Info:    Trying to load font information for OML+cmbrm on input line
- 25.
+ 37.
 
 (/usr/share/texmf-dist/tex/latex/cmbright/omlcmbrm.fd
 File: omlcmbrm.fd 2005/04/13 v8.1 (WaS)
 )
 LaTeX Font Info:    Trying to load font information for OMS+cmbrs on input line
- 25.
+ 37.
 
 (/usr/share/texmf-dist/tex/latex/cmbright/omscmbrs.fd
 File: omscmbrs.fd 2005/04/13 v8.1 (WaS)
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-25.
+37.
 
 (/usr/share/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 25.
+(Font)              <10.95> on input line 37.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 25.
+(Font)              <8> on input line 37.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 25.
+(Font)              <6> on input line 37.
  [3
 
 ] [4
 
 ]
 --------------------
- Dedicat\'oria
+ Resumo
 --------------------
+LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <10.95> not available
+(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 47.
 [5
 
 ] [6
@@ -1704,77 +1701,31 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 --------------------
  Resumo
 --------------------
-
-Overfull \hbox (12.17569pt too wide) in paragraph at lines 43--44
-[]\T1/cmbr/m/n/10.95 This do-cu-ment is ba-sed on a pre-vi-ous do-cu-ment pre-p
-a-red by Dr. Fá-tima Ro-dri-gues (DEI/ISEP). 
- []
-
-LaTeX Font Info:    Font shape `T1/cmbr/m/it' in size <10.95> not available
-(Font)              Font shape `T1/cmbr/m/sl' tried instead on input line 47.
-LaTeX Font Info:    Trying to load font information for T1+cmtl on input line 4
-7.
-(/usr/share/texmf-dist/tex/latex/cmbright/t1cmtl.fd
-File: t1cmtl.fd 2005/04/13 v8.1 (WaS)
-)
-
-LaTeX Font Warning: Font shape `T1/cmtl/b/n' undefined
-(Font)              using `T1/cmtl/m/n' instead on input line 47.
-
-LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <10.95> not available
-(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 49.
 [7
 
 ] [8
 
-]
---------------------
- Resumo
---------------------
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 58.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 58.
-LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <9> not available
-(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 58.
---------------------
- Agradecimentos
---------------------
-[9
-
-] [10
-
-] [11] [12
-
-] (.build/main.toc
-LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <8> not available
-(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 11.
-
-
-LaTeX Font Warning: Font shape `T1/cmbr/bx/n' in size <8> not available
-(Font)              Font shape `T1/cmbr/sb/n' tried instead on input line 11.
-
-[13])
+] (.build/main.toc)
 \tf@toc=\write10
 \openout10 = `main.toc'.
 
- [14] (.build/main.lof)
+ [9] [10
+
+] (.build/main.lof)
 \tf@lof=\write11
 \openout11 = `main.lof'.
 
- [15
-
-] [16
+ [11] [12
 
 ] (.build/main.lot)
 \tf@lot=\write12
 \openout12 = `main.lot'.
 
- [17] [18
+ [13] [14
 
 ]
 No file main.acr.
-[19] [20
+[15] [16
 
 ]) (./ch1/chapter1.tex
 Cap\'{\i }tulo 1.
@@ -1784,128 +1735,50 @@ Cap\'{\i }tulo 1.
 
 ]
 Cap\'{\i }tulo 2.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <24.88> on input line 3.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <20.74> on input line 3.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <17.28> on input line 3.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <14.4> on input line 9.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 9.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 9.
-LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <10> not available
-(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 9.
-
-LaTeX Font Warning: Font shape `T1/cmbr/m/sc' undefined
-(Font)              using `T1/cmbr/m/n' instead on input line 11.
-
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 13.
-
-Overfull \hbox (15.78993pt too wide) in paragraph at lines 28--30
-[]\T1/cmbr/m/n/10.95 The ^^S  Not So Short In-tro-duc-tion to L[]T[]X^^T (avai-
-la-ble on []$\T1/cmtl/b/n/10.95 http : / / www . ctan . org / tex-[]archive /
- []
-
-[3]
-Overfull \hbox (3.53058pt too wide) in paragraph at lines 56--57
-\T1/cmbr/m/n/10.95 X. Check the web-page for the L[]T[]X pro-ject for more in-f
-or-ma-tion: []$\T1/cmtl/b/n/10.95 https : / / latex-[]project .
- []
-
-Package babel Info: 'portuguese' activates 'portuges' shorthands.
-(babel)             Reported on input line 73.
-[4] [5]
 LaTeX Font Info:    Trying to load font information for TS1+cmbr on input line 
-116.
- (/usr/share/texmf-dist/tex/latex/cmbright/ts1cmbr.fd
+12.
+(/usr/share/texmf-dist/tex/latex/cmbright/ts1cmbr.fd
 File: ts1cmbr.fd 2005/04/13 v8.1 (WaS)
 )
-Overfull \hbox (8.10028pt too wide) in paragraph at lines 128--129
-[]\T1/cmtl/b/n/10.95 biber -input-directory=build -output-directory=build main 
-\T1/cmbr/m/n/10.95 -- The com-mand
- []
+LaTeX Font Info:    Font shape `T1/cmbr/m/it' in size <10.95> not available
+(Font)              Font shape `T1/cmbr/m/sl' tried instead on input line 25.
+) (./ch3/chapter3.tex
+[3{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}] [4
 
-[6{/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
-LaTeX Font Info:    Font shape `T1/cmtl/m/it' in size <10.95> not available
-(Font)              Font shape `T1/cmtl/m/sl' tried instead on input line 163.
-
-
-LaTeX Font Warning: Font shape `T1/cmtl/b/sl' undefined
-(Font)              using `T1/cmtl/b/n' instead on input line 164.
-
-[7] [8]
-
-LaTeX Warning: Citation 'Reference1' on page 9 undefined on input line 198.
-
-
-LaTeX Warning: Citation 'Reference2' on page 9 undefined on input line 198.
-
-
-LaTeX Warning: Citation 'Reference1' on page 9 undefined on input line 198.
-
-
-LaTeX Warning: Citation 'Reference3' on page 9 undefined on input line 198.
-
-
-LaTeX Warning: Citation 'Reference1' on page 9 undefined on input line 206.
-
-
-LaTeX Warning: Citation 'Reference2' on page 9 undefined on input line 207.
-
-
-LaTeX Warning: Citation 'Reference3' on page 9 undefined on input line 208.
-
-[9] [10]
-<ch2/assets/electron.pdf, id=415, 398.3386pt x 284.52756pt>
-File: ch2/assets/electron.pdf Graphic file (type pdf)
-<use ch2/assets/electron.pdf>
-Package pdftex.def Info: ch2/assets/electron.pdf  used on input line 272.
-(pdftex.def)             Requested size: 199.16881pt x 142.26343pt.
-<ch2/assets/comic.pdf, id=419, 602.25pt x 272.01625pt>
-File: ch2/assets/comic.pdf Graphic file (type pdf)
-<use ch2/assets/comic.pdf>
-Package pdftex.def Info: ch2/assets/comic.pdf  used on input line 287.
-(pdftex.def)             Requested size: 423.9459pt x 191.48923pt.
- [11 <./ch2/assets/electron.pdf>]) (./ch3/chapter3.tex [12 <./ch2/assets/comic.
-pdf>]
+]
 Cap\'{\i }tulo 3.
-Package hyperref Info: bookmark level for unknown algorithm defaults to 0 on in
-put line 15.
-[13
+) (./ch4/chapter4.tex [5]
+Package babel Info: 'portuguese' activates 'portuges' shorthands.
+(babel)             Reported on input line 3.
+ [6]
+Cap\'{\i }tulo 4.
+) (./ch5/chapter5.tex [7
 
-] (./ch3/assets/euclid.java)
-(/usr/share/texmf-dist/tex/latex/listings/lstlang1.sty
-File: lstlang1.sty 2025/11/14 1.11b listings language file
+] [8
+
+]
+Cap\'{\i }tulo 5.
+) (./ch6/chapter6.tex [9] [10
+
+]
+Cap\'{\i }tulo 6.
+) (./ch7/chapter7.tex [11] [12
+
+]
+Cap\'{\i }tulo 7.
+) (./ch8/chapter8.tex [13] [14
+
+]
+Cap\'{\i }tulo 8.
 )
-(/usr/share/texmf-dist/tex/latex/listings/lstmisc.sty
-File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-) (./ch3/assets/euclid.c)
-[14] [15]
-Overfull \hbox (11.51262pt too wide) in paragraph at lines 164--168
-\T1/cmtl/b/n/10.95 PGF / TikZ$[] \T1/cmbr/m/n/10.95 and []$\T1/cmtl/b/n/10.95 f
-tp : / / ftp . di . uminho . pt / pub / ctan / graphics / pgf / base / doc / pg
-fmanual .
- []
 
-[16]
-Overfull \hbox (6.43799pt too wide) in paragraph at lines 224--227
-[]\T1/cmbr/m/n/10.95 A great amount of exam-ples are avai-la-ble at []$\T1/cmtl
-/b/n/10.95 http : / / pgfplots . sourceforge . net / gallery .
- []
+LaTeX Warning: Empty bibliography on input line 141.
 
-[17])
+(./appendices/appendixA.tex [15] [16
 
-LaTeX Warning: Empty bibliography on input line 139.
-
-(./appendices/appendixA.tex [18]
+]
 Ap\^endice A.
-) [19
-
-] (.build/main.aux)
+) [17] (.build/main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
@@ -1914,44 +1787,30 @@ L3 programming layer <2020/03/25>
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: BF50CEEE368FE321D35D9D8EA5381D9D;6402.
-
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                main
-(biblatex)                and rerun LaTeX afterwards.
-
+(rerunfilecheck)             Checksum: 3E5212C634B6ACCD9C8F917062D785C9;2342.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 60165 strings out of 467525
- 1420471 string characters out of 5425860
- 2506176 words of memory out of 5000000
- 88144 multiletter control sequences out of 15000+600000
- 656380 words of font info for 104 fonts, out of 8000000 for 9000
+ 58764 strings out of 467525
+ 1393671 string characters out of 5425860
+ 2381632 words of memory out of 5000000
+ 86824 multiletter control sequences out of 15000+600000
+ 640460 words of font info for 64 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 101i,22n,131p,2473b,2784s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 101i,20n,131p,2473b,1714s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf-dist/fonts/type1/public/hfbright/hfbr10.pfb></usr/share/tex
 mf-dist/fonts/type1/public/hfbright/hfbr8.pfb></usr/share/texmf-dist/fonts/type
 1/public/hfbright/hfbrmi10.pfb></usr/share/texmf-dist/fonts/type1/public/hfbrig
-ht/hfbrmi8.pfb></usr/share/texmf-dist/fonts/type1/public/hfbright/hfbrsy10.pfb>
-</usr/share/texmf-dist/fonts/type1/public/hfbright/hfbrsy8.pfb></usr/share/texm
-f-dist/fonts/type1/public/cm-super/sfbbx10.pfb></usr/share/texmf-dist/fonts/typ
-e1/public/cm-super/sfbmo10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-sup
-er/sfbmo8.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfbmr10.pfb></
-usr/share/texmf-dist/fonts/type1/public/cm-super/sfbmr8.pfb></usr/share/texmf-d
-ist/fonts/type1/public/cm-super/sfbmr9.pfb></usr/share/texmf-dist/fonts/type1/p
-ublic/cm-super/sfbsr8.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sf
-btl10.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfbto10.pfb>
-Output written on .build/main.pdf (39 pages, 385841 bytes).
+ht/hfbrsy8.pfb></usr/share/texmf-dist/fonts/type1/public/cm-super/sfbbx10.pfb><
+/usr/share/texmf-dist/fonts/type1/public/cm-super/sfbmo10.pfb></usr/share/texmf
+-dist/fonts/type1/public/cm-super/sfbmr10.pfb>
+Output written on .build/main.pdf (33 pages, 108177 bytes).
 PDF statistics:
- 685 PDF objects out of 1000 (max. 8388607)
- 592 compressed objects within 6 object streams
- 139 named destinations out of 1000 (max. 500000)
- 340 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 303 PDF objects out of 1000 (max. 8388607)
+ 248 compressed objects within 3 object streams
+ 63 named destinations out of 1000 (max. 500000)
+ 146 words of extra memory for PDF output out of 10000 (max. 10000000)
 

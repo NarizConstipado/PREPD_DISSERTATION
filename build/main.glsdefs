@@ -1,14 +1,14 @@
-\glsdefs@newdocentry{RTS}%
+\glsdefs@newdocentry{HMI}%
 {%
-name={\acronymfont {\glsentryshort {RTS}}},%
-sort={RTS},%
+name={\acronymfont {\glsentryshort {HMI}}},%
+sort={HMI},%
 type={acronym},%
-first={RTS},%
-firstplural={RTSs},%
-text={RTS},%
-plural={RTSs},%
-description={Real-Time System},%
-descriptionplural={Real-Time System},%
+first={HMI},%
+firstplural={HMIs},%
+text={HMI},%
+plural={HMIs},%
+description={interfaces homem-máquina},%
+descriptionplural={interfaces homem-máquina},%
 symbol={\relax },%
 symbolplural={\relax },%
 user1={},%
@@ -17,26 +17,26 @@ user3={},%
 user4={},%
 user5={},%
 user6={},%
-long={Real-Time System},%
-longplural={Real-Time Systems},%
-short={RTS},%
-shortplural={RTSs},%
+long={interfaces homem-máquina},%
+longplural={interfaces homem-máquinas},%
+short={HMI},%
+shortplural={HMIs},%
 counter={page},%
 parent={},%
 %
 }%
 
-\glsdefs@newdocentry{GPOS}%
+\glsdefs@newdocentry{QA}%
 {%
-name={\acronymfont {\glsentryshort {GPOS}}},%
-sort={GPOS},%
+name={\acronymfont {\glsentryshort {QA}}},%
+sort={QA},%
 type={acronym},%
-first={GPOS},%
-firstplural={GPOSs},%
-text={GPOS},%
-plural={GPOSs},%
-description={General Purpose Operating System},%
-descriptionplural={General Purpose Operating System},%
+first={QA},%
+firstplural={QAs},%
+text={QA},%
+plural={QAs},%
+description={garantia de qualidade},%
+descriptionplural={garantia de qualidade},%
 symbol={\relax },%
 symbolplural={\relax },%
 user1={},%
@@ -45,26 +45,26 @@ user3={},%
 user4={},%
 user5={},%
 user6={},%
-long={General Purpose Operating System},%
-longplural={General Purpose Operating Systems},%
-short={GPOS},%
-shortplural={GPOSs},%
+long={garantia de qualidade},%
+longplural={garantia de qualidades},%
+short={QA},%
+shortplural={QAs},%
 counter={page},%
 parent={},%
 %
 }%
 
-\glsdefs@newdocentry{RTOS}%
+\glsdefs@newdocentry{LLM}%
 {%
-name={\acronymfont {\glsentryshort {RTOS}}},%
-sort={RTOS},%
+name={\acronymfont {\glsentryshort {LLM}}},%
+sort={LLM},%
 type={acronym},%
-first={RTOS},%
-firstplural={RTOSs},%
-text={RTOS},%
-plural={RTOSs},%
-description={Real-Time Operating System},%
-descriptionplural={Real-Time Operating System},%
+first={LLM},%
+firstplural={LLMs},%
+text={LLM},%
+plural={LLMs},%
+description={large language model},%
+descriptionplural={large language model},%
 symbol={\relax },%
 symbolplural={\relax },%
 user1={},%
@@ -73,26 +73,26 @@ user3={},%
 user4={},%
 user5={},%
 user6={},%
-long={Real-Time Operating System},%
-longplural={Real-Time Operating Systems},%
-short={RTOS},%
-shortplural={RTOSs},%
+long={large language model},%
+longplural={large language models},%
+short={LLM},%
+shortplural={LLMs},%
 counter={page},%
 parent={},%
 %
 }%
 
-\glsdefs@newdocentry{PGF}%
+\glsdefs@newdocentry{ACM}%
 {%
-name={\acronymfont {\glsentryshort {PGF}}},%
-sort={PGF},%
+name={\acronymfont {\glsentryshort {ACM}}},%
+sort={ACM},%
 type={acronym},%
-first={PGF},%
-firstplural={PGFs},%
-text={PGF},%
-plural={PGFs},%
-description={Portable Graphics Format},%
-descriptionplural={Portable Graphics Format},%
+first={ACM},%
+firstplural={ACMs},%
+text={ACM},%
+plural={ACMs},%
+description={},%
+descriptionplural={},%
 symbol={\relax },%
 symbolplural={\relax },%
 user1={},%
@@ -101,10 +101,10 @@ user3={},%
 user4={},%
 user5={},%
 user6={},%
-long={Portable Graphics Format},%
-longplural={Portable Graphics Formats},%
-short={PGF},%
-shortplural={PGFs},%
+long={},%
+longplural={s},%
+short={ACM},%
+shortplural={ACMs},%
 counter={page},%
 parent={},%
 %

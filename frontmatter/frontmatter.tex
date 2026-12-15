@@ -22,53 +22,52 @@
 %----------------------------------------------------------------------------------------
 %
 %\dedicatory{For/Dedicated to/To my\ldots}
-\begin{dedicatory}
-The dedicatory is optional. Below is an example of a humorous dedication.
+% \begin{dedicatory}
+% À minha família e amigos, pelo amor, apoio e presença constantes,
+% que me deram a força necessária para completar este capítulo da minha vida.
 
-"To my wife Marganit and my children Ella Rose and Daniel Adam without whom this book would have been completed two years earlier." in "An Introduction To Algebraic Topology" by Joseph J. Rotman.
-\end{dedicatory}
+% E a alguém que, em determinado momento, acreditou em mim
+% e me incentivou a dar este passo.
+% \end{dedicatory}
 
 %----------------------------------------------------------------------------------------
 %	ABSTRACT PAGE
 %----------------------------------------------------------------------------------------
 
 \begin{abstract}
+A localização de interfaces homem-máquina (HMI) em sistemas embebidos está diretamente dependente da capacidade de adaptação dos termos linguísticos e terminológicos, legibilidade da informação fornecida e restrições dos meios de apresentação, para as diferentes linguas e dialetos. A tradução do conteúdo pode causar problemas como a truncagem de texto, o sobreposição de elementos gráficos, incompatibilidade de fontes e, a mais grave, a perda de contexto. Estes desafios tornam-se particularmente pertinentes onde a interface é o único meio de comunicação entre o equipamento e seu utilizador, seja a um nível técnico ou comercial.
 
-% here you put the abstract in the main language of the work.
+Na Bosch Aveiro a situação agrava-se pela natureza da solução de gestão de traduções atual. Consiste na utilização de uma base de dados binária do Microsoft Access, tornando difícil a colaboração, o controlo de versões e a resolução de conflitos em fluxos de trabalho com base em Git. Adicionalmente limita a traçibilidade das mudanças ao longo do ciclo de vida dos diferentes produtos. Existem também requisitos para a gestão das variantes de produtos, validação visual e a consistência teminológica.
 
-This document explains the main formatting rules to apply to a TMDEI Master Dissertation work for the MSc in Computer Engineering of the Computer Engineering Department (DEI) of the School of Engineering (ISEP) of the Polytechnic of Porto (IPP).
+Este trabalho procurar desenvolver e avaliar uma prova de conceito de uma arquitetura Git-Native para gestão e validação de traduções de HMI. A arquitetura contempla um formato textual versionável com métodos de validação automatizados, como estrutural do conteúdo, visual (número de pixels) e semântica/terminológica com a ajuda de Inteligência Artificial.
 
-The rules here presented are a set of recommended good practices for formatting the disseration work. Please note that this document does not have definite hard rules, and the discussion of these and other aspects of the development of the work should be discussed with the respective supervisor(s).
+A metodologia consiste numa abordagem iterativa, cujo inicia com a análise da solução atual e levantamento de requisitos, seguida da comparação de formatos e estratégias de implementação. Assim, vários protótipos serão desenvolvidos de forma incremental, evoluindo da simples adaptação da ferramenta atual, até a versão final, com validação assistida por IA.
 
-This document is based on a previous document prepared by Dr. Fátima Rodrigues (DEI/ISEP).
-
-The abstract should usually not exceed 200 words, or one page. When the work is written in Portuguese, it should have an abstract in English.
-
-Please define up to 6 keywords that better describe your work, in the \emph{THESIS INFORMATION} block of the \file{main.tex} file.
-
+Deste modo, a prova de conceito prevê ser avaliada no contexto da empresa, recorrendo a um conjunto representativo de dados e cenários de utilização. O foco da avaliação será na adequação as necessídades dos seus utilizadores, na colaboração e na rastreabilidade, capacidade de deteção de erros e na viabilidade técnica das abordagens.
 \end{abstract}
 
 \begin{abstractotherlanguage}
-% here you put the abstract in the "other language": English, if the work is written in Portuguese; Portuguese, if the work is written in English.
+The localisation of human-machine interfaces (HMIs) in embedded systems depends directly on the ability to adapt linguistic and terminological content, ensure the readability of the information provided, and account for display constraints across different languages and dialects. Content translation can lead to issues such as text truncation, overlapping graphical elements, font incompatibilities and, most critically, loss of context. These challenges are particularly relevant in environments where the interface is the only means of communication between the equipment and its user, whether at a technical or commercial level.
 
-Trabalhos escritos em língua Inglesa devem incluir um resumo alargado com cerca de 1000 palavras, ou duas páginas.
+At Bosch Aveiro, the situation is further complicated by the nature of the current translation management solution. It relies on a binary Microsoft Access database, making collaboration, version control and conflict resolution difficult in Git-based workflows. Furthermore, it limits the traceability of changes throughout the lifecycle of different products. There are also requirements concerning product variant management, visual validation and terminological consistency.
 
-Se o trabalho estiver escrito em Português, este resumo deveria ser em língua Inglesa, com cerca de 200 palavras, ou uma página.
+This work aims to develop and evaluate a proof of concept for a Git-native architecture for HMI translation management and validation. The architecture incorporates a versionable text-based format and automated validation methods, including structural content validation, visual validation based on pixel counts, and semantic and terminological validation supported by Artificial Intelligence.
 
-Para alterar a língua basta ir às configurações do documento no ficheiro \file{main.tex} e alterar para a língua desejada ('english' ou 'portuguese')\footnote{Alterar a língua requer apagar alguns ficheiros temporários; O target \keyword{clean} do \keyword{Makefile} incluído pode ser utilizado para este propósito.}. Isto fará com que os cabeçalhos incluídos no template sejam traduzidos para a respetiva língua.
+The methodology follows an iterative approach, beginning with an analysis of the current solution and requirements gathering, followed by a comparison of formats and implementation strategies. Several prototypes will then be developed incrementally, evolving from a straightforward adaptation of the current tool towards a final version incorporating AI-assisted validation.
 
+The proof of concept is expected to be evaluated within the company's context, using a representative set of data and usage scenarios. The evaluation will focus on its suitability for users' needs, collaboration and traceability, error detection capabilities, and the technical feasibility of the proposed approaches.
 \end{abstractotherlanguage}
 
 %----------------------------------------------------------------------------------------
 %	ACKNOWLEDGEMENTS (optional)
 %----------------------------------------------------------------------------------------
 
-\begin{acknowledgements}
+% \begin{acknowledgements}
 
-The optional Acknowledgment goes here\ldots Below is an example of a humorous acknowledgment.
+% The optional Acknowledgment goes here\ldots Below is an example of a humorous acknowledgment.
 
-"I'd also like to thank the Van Allen belts for protecting us from the harmful solar wind, and the earth for being just the right distance from the sun for being conducive to life, and for the ability for water atoms to clump so efficiently, for pretty much the same reason. Finally, I'd like to thank every single one of my forebears for surviving long enough in this hostile world to procreate. Without any one of you, this book would not have been possible." in "The Woman Who Died a Lot" by Jasper Fforde.
-\end{acknowledgements}
+% "I'd also like to thank the Van Allen belts for protecting us from the harmful solar wind, and the earth for being just the right distance from the sun for being conducive to life, and for the ability for water atoms to clump so efficiently, for pretty much the same reason. Finally, I'd like to thank every single one of my forebears for surviving long enough in this hostile world to procreate. Without any one of you, this book would not have been possible." in "The Woman Who Died a Lot" by Jasper Fforde.
+% \end{acknowledgements}
 
 %----------------------------------------------------------------------------------------
 %	LIST OF CONTENTS/FIGURES/TABLES PAGES
