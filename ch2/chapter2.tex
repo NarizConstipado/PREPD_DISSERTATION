@@ -1,30 +1,25 @@
-% Chapter 2
-
-\chapter{Perguntas de Investigação e Objetivo} % Main chapter title
-
-\label{chap:Chapter2} % For referencing the chapter elsewhere, use \ref{chap:Chapter2} 
-
-%----------------------------------------------------------------------------------------
+\chapter{Perguntas de Investigação e Objetivos}
+\label{chap:Chapter2}
 
 \section{Perguntas de investigação}
 
 \begin{itemize}
-    \item \textbf{QI:} De que forma uma arquitetura Git-Native pode melhorar a gestão e validação de traduções HMI em sistemas embebidos?
-    \item \textbf{Q1:} Que formatos textuais e mecanismos de versionamento melhor respondem aos requisitos de colaboração e rastreabilidade?
-    \item \textbf{Q2:} Como automatizar a validação estrutural e visual das traduções?
-    \item \textbf{Q3:} Em que medida a IA pode apoiar a validação semântica e terminológica?
+    \item \textbf{QI:} De que forma uma arquitetura Git-Native, complementada por mecanismos automatizados de validação estrutural, visual e semântica assistida por IA, responde aos requisitos da gestão de traduções HMI em sistemas embebidos?
+    \item \textbf{Q1:} Que formatos textuais e mecanismos de versionamento melhor respondem aos requisitos de colaboração, rastreabilidade e manutenção?
+    \item \textbf{Q2:} Em que medida os mecanismos de validação estrutural e visual permitem detetar problemas nas traduções HMI, incluindo restrições de ocupação em píxeis, \textit{inserts} e variantes de produto?
+    \item \textbf{Q3:} Em que medida os modelos de linguagem podem apoiar a identificação de inconsistências semânticas e terminológicas nas traduções?
 \end{itemize}
 
 \section{Objetivos}
 
-Conceber e avaliar uma prova de conceito de uma arquitetura Git-Native para gestão e validação de traduções HMI, através dos seguintes objetivos:
+O objetivo geral consiste em conceber e avaliar uma prova de conceito de uma arquitetura Git-Native para a gestão e validação de traduções HMI. Para esse efeito, definem-se os seguintes objetivos específicos:
 
 \begin{enumerate}
-    \item Analisar a solução atual e identificar os requisitos.
-    \item Definir um modelo textual e uma arquitetura que suportem versionamento, colaboração e rastreabilidade.
-    \item Desenvolver mecanismos de validação estrutural e visual, incluindo píxeis, \textit{inserts} e variantes.
-    \item Investigar e integrar validação semântica e terminológica assistida por IA.
-    \item Avaliar o protótipo com dados e cenários representativos da Bosch Aveiro.
+    \item Analisar o processo atual da Bosch Aveiro, incluindo a solução baseada em Microsoft Access e as ferramentas internas, identificando os requisitos funcionais, não funcionais e as principais limitações.
+    \item Comparar formatos de representação textual e definir uma arquitetura que suporte versionamento, colaboração, rastreabilidade, gestão de variantes e \textit{inserts}.
+    \item Desenvolver mecanismos de validação estrutural e visual, incluindo a verificação da ocupação em píxeis e das particularidades das interfaces HMI.
+    \item Investigar e integrar mecanismos de validação semântica e terminológica assistida por Inteligência Artificial.
+    \item Avaliar o protótipo com dados e cenários representativos da Bosch Aveiro, considerando a cobertura dos requisitos, a deteção de erros, a rastreabilidade, o desempenho e, no caso dos mecanismos de IA, o custo e a latência.
 \end{enumerate}
 
-\textbf{Contributos esperados:} Um protótipo demonstrador que permita avaliar a viabilidade da abordagem proposta, contribuindo para melhorar a colaboração, rastreabilidade, deteção de erros e consistência das traduções, reduzindo o esforço de manutenção.
+\textbf{Contributos esperados:} Um protótipo demonstrador que permita avaliar a viabilidade técnica da abordagem proposta e o seu potencial para responder aos requisitos identificados, contribuindo para melhorar a colaboração, a rastreabilidade e a deteção de erros no processo de gestão de traduções HMI.

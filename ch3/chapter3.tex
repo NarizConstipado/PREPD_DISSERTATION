@@ -1,13 +1,10 @@
-% Chapter 3
-
-\chapter{Estado da Arte} % Main chapter title
-\label{chap:Chapter3} % For referencing the chapter elsewhere, use \ref{chap:Chapter3} 
+\chapter{Estado da Arte}
+\label{chap:Chapter3}
 
 A pesquisa do atual estado do mercado foi realizada com o objetivo de identificar trabalhos e abordagens existentes nas áreas da gestão de traduções, localização de interfaces, validação visual e avaliação automática da qualidade linguística. Foram analisados artigos científicos e documentação técnica, recorrendo a palavras-chave como \textbf{Git-based translation management}, \textbf{continuous localization}, \textbf{localization testing}, \textbf{internationalization presentation failures}, \textbf{embedded HMI} e \textbf{LLM translation evaluation}. Foram privilegiados os trabalhos que melhor se alinham com os objetivos previamente definidos, excluindo abordagens sem ligação direta à gestão ou validação de artefactos de localização.
 
-%----------------------------------------------------------------------------------------
 \textbf{Gestão de traduções e integração com Git}\\
-As plataformas modernas de gestão de traduções facilitam a integração do processo de localização nos fluxos de desenvolvimento de software. Por exemplo, o Weblate suporta repositórios Git e a sincronização de ficheiros de tradução com o desenvolvimento da aplicação, permitindo acompanhar as alterações ao longo do ciclo de vida do software e do produto \cite{weblate_docs}. Esta abordagem facilita o versionamento e a colaboração, embora não responda necessariamente aos requisitos específicos das interfaces embebidas identificados pela Bosch.
+As plataformas modernas de gestão de traduções podem facilitam a integração do processo de localização nos fluxos de desenvolvimento de software. Por exemplo, o Weblate suporta repositórios Git e a sincronização de ficheiros de tradução com o desenvolvimento da aplicação, permitindo acompanhar as alterações ao longo do ciclo de vida do software e do produto \cite{weblate_docs}. Esta abordagem facilita o versionamento e a colaboração, embora não responda necessariamente aos requisitos específicos das interfaces embebidas identificados pela Bosch Aveiro.
 
 \textbf{Validação de localização e interfaces gráficas}\\
 A localização pode também introduzir problemas que não são detetáveis através da análise isolada do texto, como truncagem, sobreposição de elementos, problemas com fontes e quebras de linha inadequadas. Na investigação de Mahajan et al. \cite{mahajan2018ipf}, são apresentadas abordagens para detetar e corrigir estas falhas (\textbf{Internationalization Presentation Failures}). Contudo, estas abordagens são orientadas para tecnologias Web, sendo necessário investigar como podem ser adaptadas às restrições dos sistemas embebidos.
