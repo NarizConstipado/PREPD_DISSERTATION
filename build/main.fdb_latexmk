@@ -1,13 +1,12 @@
 # Fdb version 4
-["biber build/main"] 1797458106.37866 "build/main.bcf" "build/main.bbl" "build/main" 1797459354.78785 0
-  "build/main.bcf" 1797459354.65989 108081 b59d3ab85153061e90406147390e0051 "pdflatex"
+["biber build/main"] 1797459782.56813 "build/main.bcf" "build/main.bbl" "build/main" 1797459792.77403 0
+  "build/main.bcf" 1797459792.64525 108081 b59d3ab85153061e90406147390e0051 "pdflatex"
   "mainbibliography.bib" 1797345614.25722 6153 81a493f7616caf9f90f8cf4d33084885 ""
   (generated)
   "build/main.bbl"
   "build/main.blg"
   (rewritten before read)
-["pdflatex"] 1797459351.59497 "/mnt/shared/Faculdade/ISEP/2 - S1/PREPD/Dissertacao/PREPD_BOSH/main.tex" "build/main.pdf" "main" 1797459354.7884 0
-  "/mnt/shared/Faculdade/ISEP/2 - S1/PREPD/Dissertacao/PREPD_BOSH/main.tex" 1797362314.65729 8976 4825316e165f3654903debff9a65ccf6 ""
+["pdflatex"] 1797459789.56561 "main.tex" "build/main.pdf" "main" 1797459792.77458 0
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1775415801 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/share/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1775415801 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/share/texmf-dist/fonts/map/fontname/texfonts.map" 1775415801 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -291,20 +290,20 @@
   "appendices/appendixA.tex" 1797362355.164 152 7a34107b53da73453df4a3ad30f49353 ""
   "attachments/BoschAveiro_GraficoGantt.pdf" 1797360767.36452 375377 cbdcbfa39f28eac0225cc6420d710f42 ""
   "build/main.acr" 0 -1 0 ""
-  "build/main.aux" 1797459354.64905 5218 2016cfa6b3f9371d498c42b9ef1a97a2 "pdflatex"
-  "build/main.bbl" 1797458107.11193 26373 b1962503c1c9d0e71e177e03ed22c09c "biber build/main"
-  "build/main.glsdefs" 1797459354.66156 1919 bcdec1eababd16271782db72b6a9422c "pdflatex"
-  "build/main.lof" 1797459354.66163 296 f1ddda929cbcb632d76fc6a6c0516219 "pdflatex"
-  "build/main.lot" 1797459354.66166 173 bf2ff55d16976c7ba39b2a43157155ca "pdflatex"
-  "build/main.out" 1797459354.65408 2248 f8eeaf0f91b4991ed0e3be508f2a8ea0 "pdflatex"
-  "build/main.run.xml" 1797459354.66143 2411 bb042d7e824813438056753bed2a9ada "pdflatex"
-  "build/main.toc" 1797459354.6616 1125 3141cc801dfead231e1c95d68ce99ade "pdflatex"
+  "build/main.aux" 1797459792.63831 5218 2016cfa6b3f9371d498c42b9ef1a97a2 "pdflatex"
+  "build/main.bbl" 1797459783.34253 26373 b1962503c1c9d0e71e177e03ed22c09c "biber build/main"
+  "build/main.glsdefs" 1797459792.64649 1919 bcdec1eababd16271782db72b6a9422c "pdflatex"
+  "build/main.lof" 1797459792.64657 296 f1ddda929cbcb632d76fc6a6c0516219 "pdflatex"
+  "build/main.lot" 1797459792.6466 173 bf2ff55d16976c7ba39b2a43157155ca "pdflatex"
+  "build/main.out" 1797459792.64141 2248 f8eeaf0f91b4991ed0e3be508f2a8ea0 "pdflatex"
+  "build/main.run.xml" 1797459792.64635 2411 bb042d7e824813438056753bed2a9ada "pdflatex"
+  "build/main.toc" 1797459792.64654 1125 3141cc801dfead231e1c95d68ce99ade "pdflatex"
   "ch1/chapter1.tex" 1797457794.77634 1013 c9edf407c3fcc656d770acbb318b6524 ""
-  "ch2/chapter2.tex" 1797457846.99048 2442 4d5649361aa10f8c9dea42e8f2859c5f ""
+  "ch2/chapter2.tex" 1797459768.81578 2429 5770e1e281a1c5e850b8ae86f7852290 ""
   "ch3/chapter3.tex" 1797458102.98727 3820 e081e0cce40289b0369dfdf9feeedd7e ""
   "ch4/chapter4.tex" 1797459118.41303 1218 33d429a87e7108aef9a2610464913921 ""
   "ch5/chapter5.tex" 1797459334.41877 1573 bae323c8fab05fe1a69a3a3f8f4b2396 ""
-  "ch6/chapter6.tex" 1797459351.40243 2503 0f3f7c35f9a732886b8dc8a5dbf6eebd ""
+  "ch6/chapter6.tex" 1797459371.96689 2503 0f3f7c35f9a732886b8dc8a5dbf6eebd ""
   "figures/BoschAveiro_GraficoGantt.png" 1797360331.67978 88370 9a06241c98ab72d3950db8a35d2cb791 ""
   "frontmatter/frontmatter.tex" 1797282281.92054 9455 f7d50ae30721d5b6fb8064c144a336c4 ""
   "frontmatter/glossary.tex" 1797293286.32514 204 8427ac037e9ab041badbd4ca8ca6096a ""

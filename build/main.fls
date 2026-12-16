@@ -1,7 +1,7 @@
 PWD /mnt/shared/Faculdade/ISEP/2 - S1/PREPD/Dissertacao/PREPD_BOSH
 INPUT /usr/share/texmf-dist/web2c/texmf.cnf
 INPUT /var/lib/texmf/web2c/pdftex/pdflatex.fmt
-INPUT /mnt/shared/Faculdade/ISEP/2 - S1/PREPD/Dissertacao/PREPD_BOSH/main.tex
+INPUT main.tex
 OUTPUT build/main.log
 INPUT ./tmdei-style.cls
 INPUT tmdei-style.cls
